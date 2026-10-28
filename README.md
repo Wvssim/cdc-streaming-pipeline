@@ -12,9 +12,6 @@ la supervision Kafka et le stockage objet.
 Plateforme de dépôt et de traitement de documents, bâtie sur un **pipeline CDC event-driven** :
 PostgreSQL → Debezium → Kafka → 5 microservices consommateurs indépendants (fan-out).
 
-Projet réalisé dans le cadre d'un stage de fin d'année (filière DSI, 4ᵉ année) à EMSI Casablanca,
-au sein de la société 6Solutions.
-
 ## Le principe
 
 Quand un utilisateur dépose un document, ce simple dépôt déclenche automatiquement plusieurs
