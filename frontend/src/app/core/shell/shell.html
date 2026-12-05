@@ -30,5 +30,11 @@
 </aside>
 
 <main class="content">
+  @if (isDemo) {
+    <div class="banner banner--demo">
+      Démo — flux d'événements simulé dans le navigateur. Le pipeline réel utilise PostgreSQL +
+      Debezium + Kafka + microservices Spring Boot (voir README).
+    </div>
+  }
   <router-outlet />
 </main>

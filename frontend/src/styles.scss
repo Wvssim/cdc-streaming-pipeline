@@ -179,6 +179,12 @@ input {
     background: #fef2f2;
     color: var(--status-danger);
   }
+
+  &--demo {
+    background: #fffbeb;
+    color: var(--status-warning);
+    font-weight: 500;
+  }
 }
 
 .page-placeholder {

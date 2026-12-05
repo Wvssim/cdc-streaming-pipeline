@@ -2,6 +2,7 @@ import { Component, inject } from '@angular/core';
 import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { Icon } from '../../shared/components/icon/icon';
 import { AuthService } from '../services/auth.service';
+import { environment } from '../../../environments/environment';
 
 @Component({
   selector: 'app-shell',
@@ -12,6 +13,9 @@ import { AuthService } from '../services/auth.service';
 export class Shell {
   private readonly authService = inject(AuthService);
   private readonly router = inject(Router);
+
+  /** Affiche le bandeau démo uniquement sur le build "demo" (environment.demo === true). */
+  readonly isDemo = environment.demo;
 
   readonly navItems = [
     { path: 'tableau-de-bord', label: 'Tableau de bord', icon: 'grid' as const },
